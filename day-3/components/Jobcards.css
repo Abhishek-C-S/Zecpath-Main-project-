@@ -1,0 +1,39 @@
+.job-page {
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.job-title {
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.job-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.job-card {
+  border: 1px solid #ccc;
+  padding: 18px;
+  width: 260px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.apply-btn {
+  margin-top: 12px;
+  padding: 8px 14px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background: #1d4ed8;
+}

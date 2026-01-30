@@ -1,0 +1,36 @@
+.Btn-main {
+  display: flex;
+  justify-content: center;
+  margin-top:auto;
+  text-align: center;
+}
+
+.Btn-main button {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+}
+
+/* Hover effect */
+.Btn-main button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.45);
+}
+
+/* Click effect */
+.Btn-main button:active {
+  transform: scale(0.96);
+}
+
+/* Disabled style if needed */
+.Btn-main button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

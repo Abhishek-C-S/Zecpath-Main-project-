@@ -1,0 +1,54 @@
+body {
+  padding-top: 80px;
+  background-color:rgb(56, 54, 54);
+}
+ 
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px 20px;
+  
+}
+
+
+.main-comp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px 40px;
+  margin-top: 20px;
+}
+
+.head-title {
+  max-width: 800px;
+}
+
+.head-title h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+.head-title h1 {
+  font-size: 3.8rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #38bdf8;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  text-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+}
+
+.head-title h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #cbd5e1;
+  max-width: 680px;
+  margin: auto;
+}
